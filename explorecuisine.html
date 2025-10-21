@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Cuisine - Discover Myanmar</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    /* Hero Section */
+    .hero {
+      background: url('images/foods.jpg') center/cover no-repeat;
+      height: 50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+    }
+    /* Card image */
+    .card img {
+      height: 220px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Myanmar<span style="color:#FFD700;">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="#">Explore Cuisine</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero mt-5">
+  <div class="hero-content">
+    <h1 class="display-5 fw-bold">Explore Cuisine</h1>
+    <p class="lead">Discover Myanmar’s unique flavors and traditional dishes.</p>
+  </div>
+</section>
+
+<!-- Cards Section -->
+<div class="container py-5">
+  <div class="row g-4">
+    <!-- Mohinga -->
+    <div class="col-sm-6 col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="Images/mohinga.png" class="card-img-top" alt="Mohinga">
+        <div class="card-body">
+          <h5 class="card-title">Mohinga</h5>
+          <p class="card-text">Considered Myanmar’s national dish, Mohinga is a flavorful fish noodle soup with lemongrass, turmeric, and rice noodles — often enjoyed as a hearty breakfast.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Tea Leaf Salad -->
+    <div class="col-sm-6 col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="Images/tealeaf.jpg" class="card-img-top" alt="Tea Leaf Salad">
+        <div class="card-body">
+          <h5 class="card-title">Tea Leaf Salad (Lahpet Thoke)</h5>
+          <p class="card-text">A tangy, crunchy salad made with fermented tea leaves, roasted beans, garlic, tomatoes, and sesame — a true cultural specialty of Myanmar.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Burmese Curry -->
+    <div class="col-sm-6 col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="Images/burmesecurry.jpg" class="card-img-top" alt="Burmese Curry">
+        <div class="card-body">
+          <h5 class="card-title">Burmese Curry</h5>
+          <p class="card-text">Rich and aromatic curries served with steamed rice, fresh salads, soup, and pickled vegetables — a perfect balance of flavor and texture.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Shan Noodles -->
+    <div class="col-sm-6 col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="Images/Shan-Noodles.png" class="card-img-top" alt="Shan Noodles">
+        <div class="card-body">
+          <h5 class="card-title">Shan Noodles</h5>
+          <p class="card-text">A beloved dish from Shan State featuring rice noodles, spiced chicken or pork, tomatoes, and fresh herbs — often served dry or with broth.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Samosa Soup -->
+    <div class="col-sm-6 col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="Images/samosa.jpeg" class="card-img-top" alt="Samosa Soup">
+        <div class="card-body">
+          <h5 class="card-title">Samosa Soup</h5>
+          <p class="card-text">A warm and savory soup with samosa pieces, chickpeas, potatoes, and spices — a street food favorite perfect for cooler evenings.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Coconut Noodles -->
+    <div class="col-sm-6 col-md-4">
+      <div class="card h-100 shadow-sm">
+        <img src="Images/Ohn-No-Khao-Swe-Coconut-Chicken-Noodle-Soup.png" class="card-img-top" alt="Coconut Noodles">
+        <div class="card-body">
+          <h5 class="card-title">Ohn No Khao Swe (Coconut Noodles)</h5>
+          <p class="card-text">A comforting noodle dish with chicken in a creamy coconut milk broth, topped with crispy noodles, lime, and boiled eggs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
